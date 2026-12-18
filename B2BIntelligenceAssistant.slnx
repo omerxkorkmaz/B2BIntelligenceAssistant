@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/B2B.AiClient/B2B.AiClient.csproj" />
+    <Project Path="src/B2B.McpServer/B2B.McpServer.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/B2B.McpServer.Tests/B2B.McpServer.Tests.csproj" />
+  </Folder>
+</Solution>

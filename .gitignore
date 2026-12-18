@@ -1,0 +1,13 @@
+## .NET / Visual Studio / Rider
+bin/
+obj/
+.vs/
+.idea/
+*.user
+*.suo
+*.cache
+TestResults/
+
+## Ortam degiskenleri ve gizli anahtarlar
+.env
+appsettings.Development.json
